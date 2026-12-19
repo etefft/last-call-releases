@@ -30,7 +30,9 @@ Requires macOS 13 or later on Apple silicon, or macOS 11 or later on Intel.
 
 **First throw?** Choose **Learn to play → First shots**. Press **E** to pick up the ball. Hold both mouse buttons, flick forward, and release both while the mouse is moving. On a Mac trackpad, swipe up with two fingers and lift.
 
-**Playing together?** Everyone needs the same version. One person hosts a room under **Online** and shares the host IP and optional password privately. Friends can join to play or spectate. Rooms connect directly, so the host’s router may affect who can join.
+**Playing together?** Everyone needs the same version. Host a room under **Online**. Use **Copy local IP** for friends on the same network or **Copy internet IP** for friends elsewhere when the router provides an address. Send the IP privately and share any password separately.
+
+**Joining?** Copy the host’s address, open **Online**, and click **Paste IP**. Enter the password if needed, then choose **Join as player** or **Spectate**.
 
 **Updating?** Check the version in the upper right of the main menu. Close the game before replacing your old copy. Your player and settings stay on that computer.
 
@@ -39,6 +41,5 @@ The garage includes alcohol, smoking, strong language and rude gestures. Adjust 
 ![A first-person shot across the garage table](https://raw.githubusercontent.com/etefft/last-call-releases/main/screenshots/shot.png)
 
 ![Tournament results and player stats](https://raw.githubusercontent.com/etefft/last-call-releases/main/screenshots/results.png)
-
 
 [Latest release notes](https://github.com/etefft/last-call-releases/releases/latest#release-notes)
