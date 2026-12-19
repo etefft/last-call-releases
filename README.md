@@ -1,19 +1,44 @@
 # Last Call
 
-A multiplayer beer pong game set in a garage. Choose your house rules, design your player and play a friend or the CPU.
+Welcome to the garage! Pick your house rules, grab a ball, and challenge a friend to a game of beer pong.
 
-## Download the latest version
+**[Download for Windows (.zip)](https://github.com/etefft/last-call-releases/releases/latest/download/LastCall-Windows.zip)**  ·  **[Download for Mac (.zip)](https://github.com/etefft/last-call-releases/releases/latest/download/LastCall-macOS.zip)**
 
-[Windows ZIP](https://github.com/etefft/last-call-releases/releases/latest/download/LastCall-Windows.zip) · [Mac ZIP](https://github.com/etefft/last-call-releases/releases/latest/download/LastCall-macOS.zip) · [Release notes](https://github.com/etefft/last-call-releases/releases/latest)
+Free to play. No GitHub account needed. Scanned the QR code on your phone? Send this page to your computer and open it there. Skip the **Source code** links below.
 
-Download the ZIP for your platform, extract it on that computer, and open **LastCall.exe** or **Last Call.app**. The GitHub source archives contain only this downloads page. No GitHub account is needed.
+## Opening Last Call for the first time
 
-The Windows executable is unsigned. The Mac app is ad hoc signed and has no Apple notarization. It supports Apple Silicon on macOS 13+ and Intel on macOS 11+.
+I made this game for friends. The Windows game is unsigned, and Apple hasn’t notarized the Mac app. You may see a warning the first time you open it.
 
-## First throw
+Only continue if you trust me and downloaded the ZIP from [etefft/last-call-releases](https://github.com/etefft/last-call-releases). If you see a malware alert or a message that the app will damage your computer, stop and let me know.
 
-Try **Solo practice**. Press **E** to pick up the ball. Once it settles, hold both mouse buttons, flick forward and release both. On a Mac trackpad, swipe up with two fingers and lift. Press **I** if the direction is reversed.
+### Windows
 
-## Updates
+1. Right-click **LastCall-Windows.zip** and choose **Extract All**.
+2. Open the extracted folder and double-click **LastCall.exe**.
+3. If SmartScreen says **Windows protected your PC**, select **More info → Run anyway** if available.
 
-Everyone in a room needs the same game version. From v0.2.0 onward the main menu checks for new releases. Click the version in the upper right to check again. Close the game before replacing your copy. Your player and settings stay on the same computer.
+### Mac
+
+1. Double-click **LastCall-macOS.zip** and drag **Last Call** into **Applications**.
+2. Open **Last Call** from **Applications**.
+3. If your Mac can’t verify the developer, dismiss the alert. Go to **System Settings → Privacy & Security**, scroll to **Security**, and choose **Open Anyway** if available. Confirm when prompted. [Apple’s instructions](https://support.apple.com/en-us/102445)
+
+Requires macOS 13 or later on Apple silicon, or macOS 11 or later on Intel.
+
+## Meet in the garage
+
+**First throw?** Choose **Learn to play → First shots**. Press **E** to pick up the ball. Hold both mouse buttons, flick forward, and release both while the mouse is moving. On a Mac trackpad, swipe up with two fingers and lift.
+
+**Playing together?** Everyone needs the same version. One person hosts a room under **Online** and shares the host IP and optional password privately. Friends can join to play or spectate. Rooms connect directly, so the host’s router may affect who can join.
+
+**Updating?** Check the version in the upper right of the main menu. Close the game before replacing your old copy. Your player and settings stay on that computer.
+
+The garage includes alcohol, smoking, strong language and rude gestures. Adjust trash talk, gestures and smoking under **Online → My effects**.
+
+![A first-person shot across the garage table](https://raw.githubusercontent.com/etefft/last-call-releases/main/screenshots/shot.png)
+
+![Tournament results and player stats](https://raw.githubusercontent.com/etefft/last-call-releases/main/screenshots/results.png)
+
+
+[Latest release notes](https://github.com/etefft/last-call-releases/releases/latest#release-notes)
